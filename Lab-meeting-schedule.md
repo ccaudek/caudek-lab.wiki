@@ -1,3 +1,13 @@
 # Winter 2023
 GMeet: https://meet.google.com/ygd-rbic-otg
-* 07/12 [Research Culture: Why every lab needs a handbook](https://elifesciences.org/articles/88853)
+* 14/09 16:00
+* 21/09 16:00
+* 28/09 16:00
+* 05/10 15:00
+* 12/10 12:00
+* 19/10 16:00
+* 26/10 16:00
+* 09/11 16:00
+* 23/11 16:00
+* 30/11 16:00
+* 07/12 16:00 
