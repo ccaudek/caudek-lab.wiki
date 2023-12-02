@@ -1,4 +1,6 @@
-# Winter 2023
+# Winter 2024
+
+# Fall 2023
 GMeet: https://meet.google.com/ygd-rbic-otg
 * 14/09 16:00
 * 21/09 16:00
